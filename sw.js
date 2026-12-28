@@ -1,5 +1,5 @@
 /* Service Worker สำหรับระบบเช็กชื่อนักเรียน โรงเรียนวัดนารังนก (Offline-first) */
-const CACHE_NAME = 'wnn-attendance-v1';
+const CACHE_NAME = 'wnn-attendance-v3';
 const APP_SHELL = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
